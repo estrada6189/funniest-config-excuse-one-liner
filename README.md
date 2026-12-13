@@ -4,9 +4,9 @@
 
 # Funniest Config Excuse One-Liner
 
-> I gave hello world 400 lines of config because the spec said 'scalable' and I took it personally.
+> Hello world was just the demo — the 400 lines were for the empire it would one day greet.
 
-**Character count:** 97
+**Character count:** 89
 
 ## How it works
 

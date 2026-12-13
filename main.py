@@ -10,7 +10,7 @@ Standard library only. No dependencies.
 import os
 import sys
 
-LINE = "I gave hello world 400 lines of config because the spec said 'scalable' and I took it personally."
+LINE = "Hello world was just the demo \u2014 the 400 lines were for the empire it would one day greet."
 
 
 def main() -> None:
